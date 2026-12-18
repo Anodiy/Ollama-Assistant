@@ -1,0 +1,143 @@
+[
+  {
+    "id": "2c53308c44c6",
+    "ts": "2026-12-18 19:18:41",
+    "source_text": "基于Ollma提供便捷工具，实现离线翻译、OCR、通用Chat客户端。主要目的还是做一个便捷的免费离线翻译OCR。 润色项目介绍",
+    "source": "auto",
+    "target": "auto",
+    "model": "qwen3.5:0.8b",
+    "has_image": false,
+    "kind": "general",
+    "mode": "general",
+    "role_id": "polish",
+    "role_name": "润色",
+    "turns": [
+      {
+        "role": "user",
+        "label": "你",
+        "text": "基于Ollma提供便捷工具，实现离线翻译、OCR、通用Chat客户端。主要目的还是做一个便捷的免费离线翻译OCR。 润色项目介绍"
+      },
+      {
+        "role": "assistant",
+        "label": "润色",
+        "text": "基于 Ollama 提供的便捷工具，本项目实现了离线翻译、OCR 及通用 Chat 客户端的集成应用。核心目的是打造一款高效、免费的离线翻译与 OCR 工具。",
+        "thinking": ""
+      }
+    ],
+    "messages": [],
+    "chat_history": [
+      {
+        "role": "user",
+        "content": "基于Ollma提供便捷工具，实现离线翻译、OCR、通用Chat客户端。主要目的还是做一个便捷的免费离线翻译OCR。 润色项目介绍"
+      },
+      {
+        "role": "assistant",
+        "content": "基于 Ollama 提供的便捷工具，本项目实现了离线翻译、OCR 及通用 Chat 客户端的集成应用。核心目的是打造一款高效、免费的离线翻译与 OCR 工具。"
+      }
+    ],
+    "starred": false
+  },
+  {
+    "id": "744ecea6e285",
+    "ts": "2026-12-18 19:17:32",
+    "source_text": "基于Ollma提供便捷工具，实现离线翻译、OCR、通用Chat客户端。主要目的还是做一个便捷的免费离线翻译OCR。",
+    "source": "zh",
+    "target": "en",
+    "model": "qwen3.5:0.8b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "基于Ollma提供便捷工具，实现离线翻译、OCR、通用Chat客户端。主要目的还是做一个便捷的免费离线翻译OCR。"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "Based on the Ollma tools, we provide convenient offline translation, OCR, and a general Chat client. The main purpose is to build a convenient free offline translation and OCR tool.",
+        "thinking": ""
+      },
+      {
+        "role": "user",
+        "label": "你",
+        "text": "基于Ollma提供便捷工具，实现离线翻译、OCR、通用Chat客户端。主要目的还是做一个便捷的免费离线翻译OCR。     润色项目介绍"
+      },
+      {
+        "role": "assistant",
+        "label": "AI",
+        "text": "Based on Ollma, we deliver convenient tools for offline translation, OCR, and a general Chat client. The core objective is to build a streamlined, free-offline Translation and OCR solution.",
+        "thinking": ""
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成英语。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "基于Ollma提供便捷工具，实现离线翻译、OCR、通用Chat客户端。主要目的还是做一个便捷的免费离线翻译OCR。"
+      },
+      {
+        "role": "assistant",
+        "content": "Based on the Ollma tools, we provide convenient offline translation, OCR, and a general Chat client. The main purpose is to build a convenient free offline translation and OCR tool."
+      },
+      {
+        "role": "user",
+        "content": "基于Ollma提供便捷工具，实现离线翻译、OCR、通用Chat客户端。主要目的还是做一个便捷的免费离线翻译OCR。     润色项目介绍"
+      },
+      {
+        "role": "assistant",
+        "content": "Based on Ollma, we deliver convenient tools for offline translation, OCR, and a general Chat client. The core objective is to build a streamlined, free-offline Translation and OCR solution."
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "7109e75ca69a",
+    "ts": "2026-12-18 19:03:36",
+    "source_text": "哈哈哈哈哈",
+    "source": "zh",
+    "target": "en",
+    "model": "qwen3.5:0.8b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "哈哈哈哈哈"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "Hahaha!",
+        "thinking": ""
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成英语。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "哈哈哈哈哈"
+      },
+      {
+        "role": "assistant",
+        "content": "Hahaha!"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  }
+]

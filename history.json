@@ -1,0 +1,1327 @@
+[
+  {
+    "id": "70a3dffb6477",
+    "ts": "2026-12-18 17:34:39",
+    "source_text": "Ctrl+Shift+.",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "Ctrl+Shift+."
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "控制+Shift+."
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "Ctrl+Shift+."
+      },
+      {
+        "role": "assistant",
+        "content": "控制+Shift+."
+      }
+    ],
+    "chat_history": [],
+    "starred": true
+  },
+  {
+    "id": "6ac0088a3199",
+    "ts": "2026-12-17 19:36:24",
+    "source_text": "我本将心照明月，奈何明月照水沟",
+    "source": "auto",
+    "target": "auto",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "general",
+    "mode": "general",
+    "role_id": "proofread",
+    "role_name": "纠错",
+    "turns": [
+      {
+        "role": "user",
+        "label": "你",
+        "text": "我本将心照明月，奈何明月照水沟"
+      },
+      {
+        "role": "assistant",
+        "label": "纠错",
+        "text": "我本将心照明月，奈何明月照水沟"
+      },
+      {
+        "role": "user",
+        "label": "你",
+        "text": "这句诗本该是啥"
+      },
+      {
+        "role": "assistant",
+        "label": "纠错",
+        "text": "这句诗本该是：我本无心事，奈何年少轻狂"
+      }
+    ],
+    "messages": [],
+    "chat_history": [
+      {
+        "role": "user",
+        "content": "我本将心照明月，奈何明月照水沟"
+      },
+      {
+        "role": "assistant",
+        "content": "我本将心照明月，奈何明月照水沟"
+      },
+      {
+        "role": "user",
+        "content": "这句诗本该是啥"
+      },
+      {
+        "role": "assistant",
+        "content": "这句诗本该是：我本无心事，奈何年少轻狂"
+      }
+    ],
+    "starred": true
+  },
+  {
+    "id": "7c96dacf222a",
+    "ts": "2026-12-17 18:36:18",
+    "source_text": "Dialog box, copy button, and real desktop startup with persistent processes (without error.log) all working correctly. The first half of the complete image processing pipeline (from reading the 185KB image and passing it to the vision model) has been verified. The complete translation was not finished due to the model's slow speed during testing, but the accuracy of the vision model has been independently verified.",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "Dialog box, copy button, and real desktop startup with persistent processes (without error.log) all working correctly. The first half of the complete image processing pipeline (from reading the 185KB image and passing it to the vision model) has been verified. The complete translation was not finished due to the model's slow speed during testing, but the accuracy of the vision model has been independently verified."
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "对话框、复制按钮和真实的桌面启动，以及持久化进程（无需生成错误.log文件）均已正常工作。从读取 185KB 的图像到将其传递给视觉模型，完整的图像处理流程的第一部分已验证。由于模型在测试期间运行速度较慢，因此完整的翻译尚未完成，但视觉模型的准确性已独立验证。"
+      },
+      {
+        "role": "user",
+        "label": "你",
+        "text": "对话呢"
+      },
+      {
+        "role": "assistant",
+        "label": "AI",
+        "text": "对话框"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "Dialog box, copy button, and real desktop startup with persistent processes (without error.log) all working correctly. The first half of the complete image processing pipeline (from reading the 185KB image and passing it to the vision model) has been verified. The complete translation was not finished due to the model's slow speed during testing, but the accuracy of the vision model has been independently verified."
+      },
+      {
+        "role": "assistant",
+        "content": "对话框、复制按钮和真实的桌面启动，以及持久化进程（无需生成错误.log文件）均已正常工作。从读取 185KB 的图像到将其传递给视觉模型，完整的图像处理流程的第一部分已验证。由于模型在测试期间运行速度较慢，因此完整的翻译尚未完成，但视觉模型的准确性已独立验证。"
+      },
+      {
+        "role": "assistant",
+        "content": "对话框"
+      }
+    ],
+    "starred": true
+  },
+  {
+    "id": "b39876817e13",
+    "ts": "2026-12-18 17:53:56",
+    "source_text": "    // 1. Define the model that will power the agent\n    private static final ChatModel CHAT_MODEL = ChatModelProvider.createChatModel();\n\n    public static void main(String[] args) throws IOException {\n\n        // 2. Define the agent behavior in agent_interfaces/CvGenerator.java\n\n        // 3. Create the agent using AgenticServices\n        CvGenerator cvGenerator = AgenticServices\n                .agentBuilder(CvGenerator.class)\n                .chatModel(CHAT_MODEL)\n                .outputKey(\"masterCv\") // we can optionally define the key of the output object\n                .build();\n\n        // 4. Load text file from resources/documents/user_life_story.txt\n        String lifeStory = StringLoader.loadFromResource(\"/documents/user_life_story.txt\");\n\n        // 5. We call the agent to generate the CV\n        String cv = cvGenerator.generateCv(lifeStory);\n\n        // 6. and print the generated CV\n        System.out.println(\"=== CV ===\");\n        System.out.println(cv);\n\n        // In example 1b we'll build the same agent but with structured output",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "// 1. Define the model that will power the agent\n    private static final ChatModel CHAT_MODEL = ChatModelProvider.createChatModel();\n\n    public static void main(String[] args) throws IOException {\n\n        // 2. Define the agent behavior in agent_interfaces/CvGenerator.java\n\n        // 3. Create the agent using AgenticServices\n        CvGenerator cvGenerator = AgenticServices\n                .agentBuilder(CvGenerator.class)\n                .chatModel(CHAT_MODEL)\n                .outputKey(\"masterCv\") // we can optionally define the key of the output object\n                .build();\n\n        // 4. Load text file from resources/documents/user_life_story.txt\n        String lifeStory = StringLoader.loadFromResource(\"/documents/user_life_story.txt\");\n\n        // 5. We call the agent to generate the CV\n        String cv = cvGenerator.generateCv(lifeStory);\n\n        // 6. and print the generated CV\n        System.out.println(\"=== CV ===\");\n        System.out.println(cv);\n\n        // In example 1b we'll build the same agent but with structured output"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "// 1. 定义将驱动代理的模型\n    private static final ChatModel CHAT_MODEL = ChatModelProvider.createChatModel();\n\n    public static void main(String[] args) throws IOException {\n\n        // 2. 定义代理的行为，在 agent_interfaces/CvGenerator.java 中\n\n        // 3. 使用 AgenticServices 创建代理\n        CvGenerator cvGenerator = AgenticServices\n                .agentBuilder(CvGenerator.class)\n                .chatModel(CHAT_MODEL)\n                .outputKey(\"masterCv\") // 我们可以选择性地定义输出对象的键\n                .build();\n\n        // 4. 从 resources/documents/user_life_story.txt 加载文本文件\n        String lifeStory = StringLoader.loadFromResource(\"/documents/user_life_story.txt\");\n\n        // 5. 我们调用代理来生成简历\n        String cv = cvGenerator.generateCv(lifeStory);\n\n        // 6. 并打印生成的简历\n        System.out.println(\"=== 简历 ===\");\n        System.out.println(cv);\n\n        // 在示例 1b 中，我们将构建相同的代理，但使用结构化输出"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 源语言：英语。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "// 1. Define the model that will power the agent\n    private static final ChatModel CHAT_MODEL = ChatModelProvider.createChatModel();\n\n    public static void main(String[] args) throws IOException {\n\n        // 2. Define the agent behavior in agent_interfaces/CvGenerator.java\n\n        // 3. Create the agent using AgenticServices\n        CvGenerator cvGenerator = AgenticServices\n                .agentBuilder(CvGenerator.class)\n                .chatModel(CHAT_MODEL)\n                .outputKey(\"masterCv\") // we can optionally define the key of the output object\n                .build();\n\n        // 4. Load text file from resources/documents/user_life_story.txt\n        String lifeStory = StringLoader.loadFromResource(\"/documents/user_life_story.txt\");\n\n        // 5. We call the agent to generate the CV\n        String cv = cvGenerator.generateCv(lifeStory);\n\n        // 6. and print the generated CV\n        System.out.println(\"=== CV ===\");\n        System.out.println(cv);\n\n        // In example 1b we'll build the same agent but with structured output"
+      },
+      {
+        "role": "assistant",
+        "content": "// 1. 定义将驱动代理的模型\n    private static final ChatModel CHAT_MODEL = ChatModelProvider.createChatModel();\n\n    public static void main(String[] args) throws IOException {\n\n        // 2. 定义代理的行为，在 agent_interfaces/CvGenerator.java 中\n\n        // 3. 使用 AgenticServices 创建代理\n        CvGenerator cvGenerator = AgenticServices\n                .agentBuilder(CvGenerator.class)\n                .chatModel(CHAT_MODEL)\n                .outputKey(\"masterCv\") // 我们可以选择性地定义输出对象的键\n                .build();\n\n        // 4. 从 resources/documents/user_life_story.txt 加载文本文件\n        String lifeStory = StringLoader.loadFromResource(\"/documents/user_life_story.txt\");\n\n        // 5. 我们调用代理来生成简历\n        String cv = cvGenerator.generateCv(lifeStory);\n\n        // 6. 并打印生成的简历\n        System.out.println(\"=== 简历 ===\");\n        System.out.println(cv);\n\n        // 在示例 1b 中，我们将构建相同的代理，但使用结构化输出"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "a946cdb7cb10",
+    "ts": "2026-12-18 17:50:58",
+    "source_text": "    /**\n     * This example demonstrates how to implement a basic agent to demonstrate the syntax\n     * Note that agents are only useful when combined with other agents, which we will show in the next steps.\n     * For just one agent, you can better use an AiService.\n     *\n     * This basic agent turns a user's life story into a clean and complete CV.\n     * Note that running this can take a while because the outputted CV\n     * will be quite lengthy and the model needs a while.\n     */",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "/**\n     * This example demonstrates how to implement a basic agent to demonstrate the syntax\n     * Note that agents are only useful when combined with other agents, which we will show in the next steps.\n     * For just one agent, you can better use an AiService.\n     *\n     * This basic agent turns a user's life story into a clean and complete CV.\n     * Note that running this can take a while because the outputted CV\n     * will be quite lengthy and the model needs a while.\n     */"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "/**\n     * 这是一个示例，展示了如何实现一个基本代理，以演示语法。\n     * 请注意，代理只有在与其他代理结合使用时才有用，我们将在后续步骤中展示。\n     * 对于单个代理，使用 AiService 更好。\n     *\n     * 这是一个基本代理，可以将用户的个人经历转化为一份清晰完整的简历。\n     * 请注意，运行此代理可能需要较长时间，因为生成的简历会非常冗长，模型需要一些时间来生成。\n     */"
+      },
+      {
+        "role": "user",
+        "label": "你",
+        "text": "请逐句讲解这段文字：先给出原句，再给出译文，然后简要说明其中值得学习的词汇和语法点。"
+      },
+      {
+        "role": "assistant",
+        "label": "AI",
+        "text": "**原句：**\n\n/**\n     * This example demonstrates how to implement a basic agent to demonstrate the syntax\n     * Note that agents are only useful when combined with other agents, which we will show in the next steps.\n     * For just one agent, you can better use an AiService.\n     *\n     * This basic agent turns a user's life story into a clean and complete CV.\n     * Note that running this can take a while because the outputted CV\n     * will be quite lengthy and the model needs a while.\n     */\n\n**译文：**\n\n/**\n     * 这是一个示例，展示了如何实现一个基本代理，以演示语法。\n     * 请注意，代理只有在与其他代理结合使用时才有用，我们将在后续步骤中展示。\n     * 对于单个代理，使用 AiService 更好。\n     *\n     * 这是一个基本代理，可以将用户的个人经历转化为一份清晰完整的简历。\n     * 请注意，运行此代理可能需要较长时间，因为生成的简历会非常冗长，模型需要一些时间来生成。\n     */\n\n**值得学习的词汇和语法点：**\n\n*   **\"This example demonstrates how to implement a basic agent...\"**:  这是一个标准的英文表达，用于介绍一个示例，并说明示例的目的。 \"demonstrates how to implement\" 结构清晰，易于理解。\n*   **\"Note that agents are only useful when combined with other agents...\"**: \"Note that\" 用于提供重要提示或警告。 \"are only useful when\" 强调了代理的局限性，只有在与其他代理结合使用时才有效。\n*   **\"For just one agent, you can better use an AiService.\"**:  \"For just one agent\" 明确指出针对单一代理的情况。 \"you can better use\" 表达了使用 AiService 的优势。\n*   **\"This basic agent turns a user's life story into a clean and complete CV.\"**:  \"turns a user's life story into\" 表达了将用户经历转化为简历的过程。 \"clean and complete CV\" 描述了简历的质量。\n*   **\"Note that running this can take a while because the outputted CV will be quite lengthy and the model needs a while.\"**:  再次使用 \"Note that\" 强调重要提示。 \"running this can take a while\" 说明了运行代理可能需要较长时间。 \"the outputted CV will be quite lengthy\" 描述了生成的简历的长度。 \"the model needs a while\" 说明了模型需要时间来生成简历。"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 源语言：英语。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "/**\n     * This example demonstrates how to implement a basic agent to demonstrate the syntax\n     * Note that agents are only useful when combined with other agents, which we will show in the next steps.\n     * For just one agent, you can better use an AiService.\n     *\n     * This basic agent turns a user's life story into a clean and complete CV.\n     * Note that running this can take a while because the outputted CV\n     * will be quite lengthy and the model needs a while.\n     */"
+      },
+      {
+        "role": "assistant",
+        "content": "/**\n     * 这是一个示例，展示了如何实现一个基本代理，以演示语法。\n     * 请注意，代理只有在与其他代理结合使用时才有用，我们将在后续步骤中展示。\n     * 对于单个代理，使用 AiService 更好。\n     *\n     * 这是一个基本代理，可以将用户的个人经历转化为一份清晰完整的简历。\n     * 请注意，运行此代理可能需要较长时间，因为生成的简历会非常冗长，模型需要一些时间来生成。\n     */"
+      },
+      {
+        "role": "user",
+        "content": "请逐句讲解这段文字：先给出原句，再给出译文，然后简要说明其中值得学习的词汇和语法点。"
+      },
+      {
+        "role": "assistant",
+        "content": "**原句：**\n\n/**\n     * This example demonstrates how to implement a basic agent to demonstrate the syntax\n     * Note that agents are only useful when combined with other agents, which we will show in the next steps.\n     * For just one agent, you can better use an AiService.\n     *\n     * This basic agent turns a user's life story into a clean and complete CV.\n     * Note that running this can take a while because the outputted CV\n     * will be quite lengthy and the model needs a while.\n     */\n\n**译文：**\n\n/**\n     * 这是一个示例，展示了如何实现一个基本代理，以演示语法。\n     * 请注意，代理只有在与其他代理结合使用时才有用，我们将在后续步骤中展示。\n     * 对于单个代理，使用 AiService 更好。\n     *\n     * 这是一个基本代理，可以将用户的个人经历转化为一份清晰完整的简历。\n     * 请注意，运行此代理可能需要较长时间，因为生成的简历会非常冗长，模型需要一些时间来生成。\n     */\n\n**值得学习的词汇和语法点：**\n\n*   **\"This example demonstrates how to implement a basic agent...\"**:  这是一个标准的英文表达，用于介绍一个示例，并说明示例的目的。 \"demonstrates how to implement\" 结构清晰，易于理解。\n*   **\"Note that agents are only useful when combined with other agents...\"**: \"Note that\" 用于提供重要提示或警告。 \"are only useful when\" 强调了代理的局限性，只有在与其他代理结合使用时才有效。\n*   **\"For just one agent, you can better use an AiService.\"**:  \"For just one agent\" 明确指出针对单一代理的情况。 \"you can better use\" 表达了使用 AiService 的优势。\n*   **\"This basic agent turns a user's life story into a clean and complete CV.\"**:  \"turns a user's life story into\" 表达了将用户经历转化为简历的过程。 \"clean and complete CV\" 描述了简历的质量。\n*   **\"Note that running this can take a while because the outputted CV will be quite lengthy and the model needs a while.\"**:  再次使用 \"Note that\" 强调重要提示。 \"running this can take a while\" 说明了运行代理可能需要较长时间。 \"the outputted CV will be quite lengthy\" 描述了生成的简历的长度。 \"the model needs a while\" 说明了模型需要时间来生成简历。"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "6977fc71e938",
+    "ts": "2026-12-18 17:48:54",
+    "source_text": "    /**\n     * This example demonstrates how to implement a basic agent to demonstrate the syntax\n     * Note that agents are only useful when combined with other agents, which we will show in the next steps.\n     * For just one agent, you can better use an AiService.\n     *\n     * This basic agent turns a user's life story into a clean and complete CV.\n     * Note that running this can take a while because the outputted CV\n     * will be quite lengthy and the model needs a while.\n     */",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "/**\n     * This example demonstrates how to implement a basic agent to demonstrate the syntax\n     * Note that agents are only useful when combined with other agents, which we will show in the next steps.\n     * For just one agent, you can better use an AiService.\n     *\n     * This basic agent turns a user's life story into a clean and complete CV.\n     * Note that running this can take a while because the outputted CV\n     * will be quite lengthy and the model needs a while.\n     */"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "/**\n     * 这是一个示例，展示了如何实现一个基本代理，以演示语法。\n     * 请注意，代理只有在与其他代理结合使用时才有用，我们将在后续步骤中展示。\n     * 对于单个代理，使用 AiService 可能会更好。\n     *\n     * 这是一个基本代理，可以将用户的个人经历转化为一份清晰完整的简历。\n     * 请注意，运行此代理可能需要一些时间，因为生成的简历会很长，模型需要一些时间来生成。\n     */"
+      },
+      {
+        "role": "user",
+        "label": "你",
+        "text": "请提取原文中的关键词汇及对应的译文词汇，形成两列表格（原文词汇 | 译文词汇），方便学习记忆，只输出表格。"
+      },
+      {
+        "role": "assistant",
+        "label": "AI",
+        "text": "| 原文词汇 | 译文词汇 |\n|---|---|\n| This example demonstrates how to implement a basic agent to demonstrate the syntax | 这是一个示例，展示了如何实现一个基本代理，以演示语法 |\n| Note that agents are only useful when combined with other agents, which we will show in the next steps. | 请注意，代理只有在与其他代理结合使用时才有用，我们将在后续步骤中展示。 |\n| For just one agent, you can better use an AiService. | 对于单个代理，使用 AiService 可能会更好。 |\n| This basic agent turns a user's life story into a clean and complete CV. | 这是一个基本代理，可以将用户的个人经历转化为一份清晰完整的简历。 |\n| Note that running this can take a while because the outputted CV will be quite lengthy and the model needs a while. | 请注意，运行此代理可能需要一些时间，因为生成的简历会很长，模型需要一些时间来生成。 |"
+      },
+      {
+        "role": "user",
+        "label": "你",
+        "text": "请把原文和译文按句子逐句对齐，形成表格（原句 | 译句），保留原有语序，只输出表格。"
+      },
+      {
+        "role": "assistant",
+        "label": "AI",
+        "text": "| 原句 | 译句 |\n|---|---|\n| This example demonstrates how to implement a basic agent to demonstrate the syntax | 这是一个示例，展示了如何实现一个基本代理，以演示语法 |\n| Note that agents are only useful when combined with other agents, which we will show in the next steps. | 请注意，代理只有在与其他代理结合使用时才有用，我们将在后续步骤中展示。 |\n| For just one agent, you can better use an AiService. | 对于单个代理，使用 AiService 可能会更好。 |\n| This basic agent turns a user's life story into a clean and complete CV. | 这是一个基本代理，可以将用户的个人经历转化为一份清晰完整的简历。 |\n| Note that running this can take a while because the outputted CV will be quite lengthy and the model needs a while. | 请注意，运行此代理可能需要一些时间，因为生成的简历会很长，模型需要一些时间来生成。 |"
+      },
+      {
+        "role": "user",
+        "label": "你",
+        "text": "请逐句讲解这段文字：先给出原句，再给出译文，然后简要说明其中值得学习的词汇和语法点。"
+      },
+      {
+        "role": "assistant",
+        "label": "AI",
+        "text": "好的，下面是逐句讲解：\n\n**1. 原句:** This example demonstrates how to implement a basic agent to demonstrate the syntax.\n**译文:** 这是一个示例，展示了如何实现一个基本代理，以演示语法。\n**学习点:**\n*   “demonstrates”：动词，表示“展示”、“证明”。\n*   “implement”：动词，表示“实现”、“实施”。\n*   “basic agent”：表示“基本代理”，是文章的核心概念。\n*   “syntax”：名词，表示“语法”。\n\n**2. 原句:** Note that agents are only useful when combined with other agents, which we will show in the next steps.\n**译文:** 请注意，代理只有在与其他代理结合使用时才有用，我们将在后续步骤中展示。\n**学习点:**\n*   “Note that”：表示“请注意”。\n*   “combined with”：介词短语，表示“与...结合”。\n*   “useful”：形容词，表示“有用的”。\n*   “in the next steps”：表示“在后续步骤中”。\n\n**3. 原句:** For just one agent, you can better use an AiService.\n**译文:** 对于单个代理，使用 AiService 可能会更好。\n**学习点:**\n*   “For just one agent”：表示“对于单个代理”。\n*   “AiService”：名词，表示“人工智能服务”。\n*   “better use”：表示“更好使用”。\n\n**4. 原句:** This basic agent turns a user's life story into a clean and complete CV.\n**译文:** 这是一个基本代理，可以将用户的个人经历转化为一份清晰完整的简历。\n**学习点:**\n*   “turns into”：动词短语，表示“转化为”。\n*   “user's life story”：表示“用户的个人经历”。\n*   “clean and complete CV”：表示“清晰完整的简历”。\n\n**5. 原句:** Note that running this can take a while because the outputted CV will be quite lengthy and the model needs a while.\n**译文:** 请注意，运行此代理可能需要一些时间，因为生成的简历会很长，模型需要一些时间来生成。\n**学习点:**\n*   “running this”：表示“运行这个”。\n*   “can take a while”：表示“可能需要一些时间”。\n*   “outputted CV”：表示“生成的简历”。\n*   “quite lengthy”：表示“相当长”。\n*   “the model needs a while”：表示“模型需要一些时间”。"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 源语言：英语。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "/**\n     * This example demonstrates how to implement a basic agent to demonstrate the syntax\n     * Note that agents are only useful when combined with other agents, which we will show in the next steps.\n     * For just one agent, you can better use an AiService.\n     *\n     * This basic agent turns a user's life story into a clean and complete CV.\n     * Note that running this can take a while because the outputted CV\n     * will be quite lengthy and the model needs a while.\n     */"
+      },
+      {
+        "role": "assistant",
+        "content": "/**\n     * 这是一个示例，展示了如何实现一个基本代理，以演示语法。\n     * 请注意，代理只有在与其他代理结合使用时才有用，我们将在后续步骤中展示。\n     * 对于单个代理，使用 AiService 可能会更好。\n     *\n     * 这是一个基本代理，可以将用户的个人经历转化为一份清晰完整的简历。\n     * 请注意，运行此代理可能需要一些时间，因为生成的简历会很长，模型需要一些时间来生成。\n     */"
+      },
+      {
+        "role": "user",
+        "content": "请提取原文中的关键词汇及对应的译文词汇，形成两列表格（原文词汇 | 译文词汇），方便学习记忆，只输出表格。"
+      },
+      {
+        "role": "assistant",
+        "content": "| 原文词汇 | 译文词汇 |\n|---|---|\n| This example demonstrates how to implement a basic agent to demonstrate the syntax | 这是一个示例，展示了如何实现一个基本代理，以演示语法 |\n| Note that agents are only useful when combined with other agents, which we will show in the next steps. | 请注意，代理只有在与其他代理结合使用时才有用，我们将在后续步骤中展示。 |\n| For just one agent, you can better use an AiService. | 对于单个代理，使用 AiService 可能会更好。 |\n| This basic agent turns a user's life story into a clean and complete CV. | 这是一个基本代理，可以将用户的个人经历转化为一份清晰完整的简历。 |\n| Note that running this can take a while because the outputted CV will be quite lengthy and the model needs a while. | 请注意，运行此代理可能需要一些时间，因为生成的简历会很长，模型需要一些时间来生成。 |"
+      },
+      {
+        "role": "user",
+        "content": "请把原文和译文按句子逐句对齐，形成表格（原句 | 译句），保留原有语序，只输出表格。"
+      },
+      {
+        "role": "assistant",
+        "content": "| 原句 | 译句 |\n|---|---|\n| This example demonstrates how to implement a basic agent to demonstrate the syntax | 这是一个示例，展示了如何实现一个基本代理，以演示语法 |\n| Note that agents are only useful when combined with other agents, which we will show in the next steps. | 请注意，代理只有在与其他代理结合使用时才有用，我们将在后续步骤中展示。 |\n| For just one agent, you can better use an AiService. | 对于单个代理，使用 AiService 可能会更好。 |\n| This basic agent turns a user's life story into a clean and complete CV. | 这是一个基本代理，可以将用户的个人经历转化为一份清晰完整的简历。 |\n| Note that running this can take a while because the outputted CV will be quite lengthy and the model needs a while. | 请注意，运行此代理可能需要一些时间，因为生成的简历会很长，模型需要一些时间来生成。 |"
+      },
+      {
+        "role": "user",
+        "content": "请逐句讲解这段文字：先给出原句，再给出译文，然后简要说明其中值得学习的词汇和语法点。"
+      },
+      {
+        "role": "assistant",
+        "content": "好的，下面是逐句讲解：\n\n**1. 原句:** This example demonstrates how to implement a basic agent to demonstrate the syntax.\n**译文:** 这是一个示例，展示了如何实现一个基本代理，以演示语法。\n**学习点:**\n*   “demonstrates”：动词，表示“展示”、“证明”。\n*   “implement”：动词，表示“实现”、“实施”。\n*   “basic agent”：表示“基本代理”，是文章的核心概念。\n*   “syntax”：名词，表示“语法”。\n\n**2. 原句:** Note that agents are only useful when combined with other agents, which we will show in the next steps.\n**译文:** 请注意，代理只有在与其他代理结合使用时才有用，我们将在后续步骤中展示。\n**学习点:**\n*   “Note that”：表示“请注意”。\n*   “combined with”：介词短语，表示“与...结合”。\n*   “useful”：形容词，表示“有用的”。\n*   “in the next steps”：表示“在后续步骤中”。\n\n**3. 原句:** For just one agent, you can better use an AiService.\n**译文:** 对于单个代理，使用 AiService 可能会更好。\n**学习点:**\n*   “For just one agent”：表示“对于单个代理”。\n*   “AiService”：名词，表示“人工智能服务”。\n*   “better use”：表示“更好使用”。\n\n**4. 原句:** This basic agent turns a user's life story into a clean and complete CV.\n**译文:** 这是一个基本代理，可以将用户的个人经历转化为一份清晰完整的简历。\n**学习点:**\n*   “turns into”：动词短语，表示“转化为”。\n*   “user's life story”：表示“用户的个人经历”。\n*   “clean and complete CV”：表示“清晰完整的简历”。\n\n**5. 原句:** Note that running this can take a while because the outputted CV will be quite lengthy and the model needs a while.\n**译文:** 请注意，运行此代理可能需要一些时间，因为生成的简历会很长，模型需要一些时间来生成。\n**学习点:**\n*   “running this”：表示“运行这个”。\n*   “can take a while”：表示“可能需要一些时间”。\n*   “outputted CV”：表示“生成的简历”。\n*   “quite lengthy”：表示“相当长”。\n*   “the model needs a while”：表示“模型需要一些时间”。"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "6b8f046d170f",
+    "ts": "2026-12-18 17:37:48",
+    "source_text": "    /**\n     * This example demonstrates how to implement a basic agent to demonstrate the syntax\n     * Note that agents are only useful when combined with other agents, which we will show in the next steps.\n     * For just one agent, you can better use an AiService.\n     *\n     * This basic agent turns a user's life story into a clean and complete CV.\n     * Note that running this can take a while because the outputted CV\n     * will be quite lengthy and the model needs a while.\n     */\n",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "/**\n     * This example demonstrates how to implement a basic agent to demonstrate the syntax\n     * Note that agents are only useful when combined with other agents, which we will show in the next steps.\n     * For just one agent, you can better use an AiService.\n     *\n     * This basic agent turns a user's life story into a clean and complete CV.\n     * Note that running this can take a while because the outputted CV\n     * will be quite lengthy and the model needs a while.\n     */"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "/**\n     * 这是一个示例，展示了如何实现一个基本代理，以演示语法。\n     * 请注意，只有在与其他代理结合使用时，代理才是有用的。\n     * 对于单个代理，使用 AiService 可能会更好。\n     *\n     * 这是一个基本代理，可以将用户的个人经历转化为一份清晰完整的简历。\n     * 请注意，运行此代理可能需要较长时间，因为生成的简历会非常冗长，模型需要一些时间来生成。\n     */"
+      },
+      {
+        "role": "user",
+        "label": "你",
+        "text": "核心词汇"
+      },
+      {
+        "role": "assistant",
+        "label": "AI",
+        "text": "核心词汇：代理、简历、个人经历、清晰、完整、语法、AiService"
+      },
+      {
+        "role": "user",
+        "label": "你",
+        "text": "核心词汇对照"
+      },
+      {
+        "role": "assistant",
+        "label": "AI",
+        "text": "| 英文核心词汇 | 简体中文对应词汇 |\n|---|---|\n| agent | 代理 |\n| CV | 简历 |\n| user's life story | 个人经历 |\n| clean and complete | 清晰和完整 |"
+      },
+      {
+        "role": "user",
+        "label": "你",
+        "text": "解释这段话的含义，用目标语言表达"
+      },
+      {
+        "role": "assistant",
+        "label": "AI",
+        "text": "这段话解释了一个简单的代理（agent）的用途，并强调了其局限性。\n\n具体来说，这段话说明：\n\n*   **代理的用途：** 该示例展示了一个基本代理，用于将用户的个人经历转化为一份清晰、完整的简历。\n*   **代理的局限性：** 仅仅使用单个代理可能不是最佳选择，因为代理通常需要与其他代理结合使用才能发挥作用。因此，对于单个任务，使用 `AiService` 可能会更有效。\n*   **运行时间：** 生成一份详细的简历需要较长的时间，因为模型需要处理大量信息。"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "/**\n     * This example demonstrates how to implement a basic agent to demonstrate the syntax\n     * Note that agents are only useful when combined with other agents, which we will show in the next steps.\n     * For just one agent, you can better use an AiService.\n     *\n     * This basic agent turns a user's life story into a clean and complete CV.\n     * Note that running this can take a while because the outputted CV\n     * will be quite lengthy and the model needs a while.\n     */"
+      },
+      {
+        "role": "assistant",
+        "content": "/**\n     * 这是一个示例，展示了如何实现一个基本代理，以演示语法。\n     * 请注意，只有在与其他代理结合使用时，代理才是有用的。\n     * 对于单个代理，使用 AiService 可能会更好。\n     *\n     * 这是一个基本代理，可以将用户的个人经历转化为一份清晰完整的简历。\n     * 请注意，运行此代理可能需要较长时间，因为生成的简历会非常冗长，模型需要一些时间来生成。\n     */"
+      },
+      {
+        "role": "user",
+        "content": "核心词汇"
+      },
+      {
+        "role": "assistant",
+        "content": "核心词汇：代理、简历、个人经历、清晰、完整、语法、AiService"
+      },
+      {
+        "role": "user",
+        "content": "核心词汇对照"
+      },
+      {
+        "role": "assistant",
+        "content": "| 英文核心词汇 | 简体中文对应词汇 |\n|---|---|\n| agent | 代理 |\n| CV | 简历 |\n| user's life story | 个人经历 |\n| clean and complete | 清晰和完整 |"
+      },
+      {
+        "role": "user",
+        "content": "解释这段话的含义，用目标语言表达"
+      },
+      {
+        "role": "assistant",
+        "content": "这段话解释了一个简单的代理（agent）的用途，并强调了其局限性。\n\n具体来说，这段话说明：\n\n*   **代理的用途：** 该示例展示了一个基本代理，用于将用户的个人经历转化为一份清晰、完整的简历。\n*   **代理的局限性：** 仅仅使用单个代理可能不是最佳选择，因为代理通常需要与其他代理结合使用才能发挥作用。因此，对于单个任务，使用 `AiService` 可能会更有效。\n*   **运行时间：** 生成一份详细的简历需要较长的时间，因为模型需要处理大量信息。"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "5c667ea87ac1",
+    "ts": "2026-12-18 17:37:03",
+    "source_text": "    private static final ChatModel CHAT_MODEL = ChatModelProvider.createChatModel();\n",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "private static final ChatModel CHAT_MODEL = ChatModelProvider.createChatModel();"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "私有的静态常量 `CHAT_MODEL` 被设置为 `ChatModelProvider.createChatModel()` 的结果。"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "private static final ChatModel CHAT_MODEL = ChatModelProvider.createChatModel();"
+      },
+      {
+        "role": "assistant",
+        "content": "私有的静态常量 `CHAT_MODEL` 被设置为 `ChatModelProvider.createChatModel()` 的结果。"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "2e48b6000076",
+    "ts": "2026-12-18 17:34:22",
+    "source_text": "    private static final ChatModel CHAT_MODEL = ChatModelProvider.createChatModel();\n",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "private static final ChatModel CHAT_MODEL = ChatModelProvider.createChatModel();"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "私有的静态常量 `CHAT_MODEL` 被设置为 `ChatModelProvider.createChatModel()` 的结果。"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "private static final ChatModel CHAT_MODEL = ChatModelProvider.createChatModel();"
+      },
+      {
+        "role": "assistant",
+        "content": "私有的静态常量 `CHAT_MODEL` 被设置为 `ChatModelProvider.createChatModel()` 的结果。"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "309a07d7e6e8",
+    "ts": "2026-12-18 17:31:19",
+    "source_text": "    /**\n",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "/**"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "/**"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "/**"
+      },
+      {
+        "role": "assistant",
+        "content": "/**"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "5a24945efc51",
+    "ts": "2026-12-18 17:31:05",
+    "source_text": "     * Note that agents are only useful when combined with other agents, which we will show in the next steps.\n",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "* Note that agents are only useful when combined with other agents, which we will show in the next steps."
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "* 请注意，这些代理只有在与其他代理结合使用时才有用，我们将会在后续步骤中展示。"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "* Note that agents are only useful when combined with other agents, which we will show in the next steps."
+      },
+      {
+        "role": "assistant",
+        "content": "* 请注意，这些代理只有在与其他代理结合使用时才有用，我们将会在后续步骤中展示。"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "d03ae741caed",
+    "ts": "2026-12-18 17:30:53",
+    "source_text": "Ctrl+Shift+.",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "Ctrl+Shift+."
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "控制+Shift+."
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "Ctrl+Shift+."
+      },
+      {
+        "role": "assistant",
+        "content": "控制+Shift+."
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "e07ea83a9c23",
+    "ts": "2026-12-18 17:26:14",
+    "source_text": "    .\n",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "."
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "."
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "."
+      },
+      {
+        "role": "assistant",
+        "content": "."
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "93ba49eaa299",
+    "ts": "2026-12-18 17:18:42",
+    "source_text": "_1_basic_agent/_1a_Basic_Agent_Example.java:14",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "_1_basic_agent/_1a_Basic_Agent_Example.java:14"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "_1_基本代理/_1a_基本代理_示例.java:14"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "_1_basic_agent/_1a_Basic_Agent_Example.java:14"
+      },
+      {
+        "role": "assistant",
+        "content": "_1_基本代理/_1a_基本代理_示例.java:14"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "cc4b4d3b8153",
+    "ts": "2026-12-18 17:18:18",
+    "source_text": "_1_basic_agent/_1a_Basic_Agent_Example.java:14",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "_1_basic_agent/_1a_Basic_Agent_Example.java:14"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "_1_基本代理/_1a_基本代理_示例.java:14"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "_1_basic_agent/_1a_Basic_Agent_Example.java:14"
+      },
+      {
+        "role": "assistant",
+        "content": "_1_基本代理/_1a_基本代理_示例.java:14"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "b579cca7a455",
+    "ts": "2026-12-18 17:18:16",
+    "source_text": "Ctrl+Shift+Alt+E",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "Ctrl+Shift+Alt+E"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "Ctrl+Shift+Alt+E"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "Ctrl+Shift+Alt+E"
+      },
+      {
+        "role": "assistant",
+        "content": "Ctrl+Shift+Alt+E"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "8252d4812fd3",
+    "ts": "2026-12-18 17:18:12",
+    "source_text": "_1_basic_agent/_1a_Basic_Agent_Example.java:14",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "_1_basic_agent/_1a_Basic_Agent_Example.java:14"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "_1_基本代理/_1a_基本代理_示例.java:14"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "_1_basic_agent/_1a_Basic_Agent_Example.java:14"
+      },
+      {
+        "role": "assistant",
+        "content": "_1_基本代理/_1a_基本代理_示例.java:14"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "7c9a9373777c",
+    "ts": "2026-12-18 17:17:09",
+    "source_text": "_1_basic_agent/_1a_Basic_Agent_Example.java:14",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "_1_basic_agent/_1a_Basic_Agent_Example.java:14"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "_1_基本代理/_1a_基本代理_示例.java:14"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "_1_basic_agent/_1a_Basic_Agent_Example.java:14"
+      },
+      {
+        "role": "assistant",
+        "content": "_1_基本代理/_1a_基本代理_示例.java:14"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "d4912339f2bd",
+    "ts": "2026-12-18 17:16:47",
+    "source_text": "_1_basic_agent/_1a_Basic_Agent_Example.java:14",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "_1_basic_agent/_1a_Basic_Agent_Example.java:14"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "_1_基本代理/_1a_基本代理_示例.java:14"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "_1_basic_agent/_1a_Basic_Agent_Example.java:14"
+      },
+      {
+        "role": "assistant",
+        "content": "_1_基本代理/_1a_基本代理_示例.java:14"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "4d0628ff686f",
+    "ts": "2026-12-18 17:16:30",
+    "source_text": "Ctrl+Shift+Alt+E",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "Ctrl+Shift+Alt+E"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "Ctrl+Shift+Alt+E"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "Ctrl+Shift+Alt+E"
+      },
+      {
+        "role": "assistant",
+        "content": "Ctrl+Shift+Alt+E"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "8120d6209e58",
+    "ts": "2026-12-17 20:31:14",
+    "source_text": "[图片]",
+    "source": "auto",
+    "target": "auto",
+    "model": "abliterant/qwen3.5-rana:latest",
+    "has_image": true,
+    "kind": "ocr",
+    "mode": "ocr",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "图片",
+        "text": "[图片]"
+      },
+      {
+        "role": "assistant",
+        "label": "识别结果",
+        "text": ""
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业的 OCR 文字识别引擎。请识别用户提供的图片中的所有文字，并原样输出。\n严格规则：\n1. 逐字、忠实地识别，保持原有的行序、段落、换行、列表与标点。\n2. 只输出识别出的文字本身，不要翻译、不要解释、不要添加任何说明、标题或引号。\n3. 不要编造、补全或猜测图中不存在的内容；确实无法辨认的字用「□」表示。\n4. 若图片中没有任何文字，只输出：图片中未检测到文字。"
+      },
+      {
+        "role": "user",
+        "content": "请逐字识别这张图片中的所有文字，原样输出。"
+      },
+      {
+        "role": "assistant",
+        "content": ""
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "6b13cc86b12a",
+    "ts": "2026-12-17 20:22:41",
+    "source_text": "     * This example demonstrates how to implement a basic agent to demonstrate the syntax\n     * Note that agents are only useful when combined with other agents, which we will show in the next steps.\n     * For just one agent, you can better use an AiService.",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "* This example demonstrates how to implement a basic agent to demonstrate the syntax\n     * Note that agents are only useful when combined with other agents, which we will show in the next steps.\n     * For just one agent, you can better use an AiService."
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "* 这个例子展示了如何实现一个基本代理，以演示语法。\n     * 请注意，代理只有在与其他代理结合使用时才是有用的，我们将会在后续步骤中展示。\n     * 对于单个代理，使用 AiService 可能会更好。"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "* This example demonstrates how to implement a basic agent to demonstrate the syntax\n     * Note that agents are only useful when combined with other agents, which we will show in the next steps.\n     * For just one agent, you can better use an AiService."
+      },
+      {
+        "role": "assistant",
+        "content": "* 这个例子展示了如何实现一个基本代理，以演示语法。\n     * 请注意，代理只有在与其他代理结合使用时才是有用的，我们将会在后续步骤中展示。\n     * 对于单个代理，使用 AiService 可能会更好。"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "39d6c0af8b57",
+    "ts": "2026-12-17 20:00:50",
+    "source_text": "    /**\n     * This example demonstrates how to implement a basic agent to demonstrate the syntax\n     * Note that agents are only useful when combined with other agents, which we will show in the next steps.\n     * For just one agent, you can better use an AiService.\n     *\n     * This basic agent turns a user's life story into a clean and complete CV.\n     * Note that running this can take a while because the outputted CV\n     * will be quite lengthy and the model needs a while.\n     */",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "/**\n     * This example demonstrates how to implement a basic agent to demonstrate the syntax\n     * Note that agents are only useful when combined with other agents, which we will show in the next steps.\n     * For just one agent, you can better use an AiService.\n     *\n     * This basic agent turns a user's life story into a clean and complete CV.\n     * Note that running this can take a while because the outputted CV\n     * will be quite lengthy and the model needs a while.\n     */"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "/**\n     * 这是一个示例，展示了如何实现一个基本代理，以演示语法。\n     * 请注意，代理只有在与其他代理结合使用时才有用，我们将在后续步骤中展示。\n     * 对于单个代理，使用 AiService 可能会更好。\n     *\n     * 这是一个基本代理，可以将用户的个人经历转化为一份清晰完整的简历。\n     * 请注意，运行此代理可能需要较长时间，因为生成的简历\n     * 会非常冗长，模型需要一定的时间来生成。\n     */"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "/**\n     * This example demonstrates how to implement a basic agent to demonstrate the syntax\n     * Note that agents are only useful when combined with other agents, which we will show in the next steps.\n     * For just one agent, you can better use an AiService.\n     *\n     * This basic agent turns a user's life story into a clean and complete CV.\n     * Note that running this can take a while because the outputted CV\n     * will be quite lengthy and the model needs a while.\n     */"
+      },
+      {
+        "role": "assistant",
+        "content": "/**\n     * 这是一个示例，展示了如何实现一个基本代理，以演示语法。\n     * 请注意，代理只有在与其他代理结合使用时才有用，我们将在后续步骤中展示。\n     * 对于单个代理，使用 AiService 可能会更好。\n     *\n     * 这是一个基本代理，可以将用户的个人经历转化为一份清晰完整的简历。\n     * 请注意，运行此代理可能需要较长时间，因为生成的简历\n     * 会非常冗长，模型需要一定的时间来生成。\n     */"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "4c97d5f96080",
+    "ts": "2026-12-17 19:59:42",
+    "source_text": "<mirror>\n  <id>aliyun</id>\n  <mirrorOf>central</mirrorOf>\n  <url>https://maven.aliyun.com/repository/public</url>\n</mirror>\n",
+    "source": "en",
+    "target": "zh",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "<mirror>\n  <id>aliyun</id>\n  <mirrorOf>central</mirrorOf>\n  <url>https://maven.aliyun.com/repository/public</url>\n</mirror>"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "<镜像>\n  <id>aliyun</id>\n  <镜像源>central</镜像源>\n  <url>https://maven.aliyun.com/repository/public</url>\n</镜像>"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "<mirror>\n  <id>aliyun</id>\n  <mirrorOf>central</mirrorOf>\n  <url>https://maven.aliyun.com/repository/public</url>\n</mirror>"
+      },
+      {
+        "role": "assistant",
+        "content": "<镜像>\n  <id>aliyun</id>\n  <镜像源>central</镜像源>\n  <url>https://maven.aliyun.com/repository/public</url>\n</镜像>"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "0d117214bedc",
+    "ts": "2026-12-17 19:52:38",
+    "source_text": "1+2X3-9X1+0X5+6-9/3=?",
+    "source": "en",
+    "target": "zh",
+    "model": "qwen3.5:0.8b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "1+2X3-9X1+0X5+6-9/3=?"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": ""
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成简体中文。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "1+2X3-9X1+0X5+6-9/3=?"
+      },
+      {
+        "role": "assistant",
+        "content": ""
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "00a60e0373ad",
+    "ts": "2026-12-17 19:40:36",
+    "source_text": "喵呜！我还没吃呢！肚子好饿，想吃小鱼干或者香喷喷的猫粮！",
+    "source": "zh",
+    "target": "en",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "translate",
+    "mode": "translate",
+    "role_id": "",
+    "role_name": "",
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "喵呜！我还没吃呢！肚子好饿，想吃小鱼干或者香喷喷的猫粮！"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "Meow! I haven't eaten yet! My tummy is so hungry, I want some fish snacks or delicious cat food!"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成英语。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "喵呜！我还没吃呢！肚子好饿，想吃小鱼干或者香喷喷的猫粮！"
+      },
+      {
+        "role": "assistant",
+        "content": "Meow! I haven't eaten yet! My tummy is so hungry, I want some fish snacks or delicious cat food!"
+      }
+    ],
+    "chat_history": [],
+    "starred": false
+  },
+  {
+    "id": "5f97c3749ee0",
+    "ts": "2026-12-17 19:37:34",
+    "source_text": "我本将心照明月，奈何明月照水沟",
+    "source": "auto",
+    "target": "auto",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "general",
+    "mode": "general",
+    "role_id": "explain",
+    "role_name": "解释",
+    "turns": [
+      {
+        "role": "user",
+        "label": "你",
+        "text": "我本将心照明月，奈何明月照水沟"
+      },
+      {
+        "role": "assistant",
+        "label": "解释",
+        "text": "这句话出自李白的《静夜思》，意思是诗人本想静静地欣赏月光，但明月却照亮了水沟，诗人由此联想到家乡的月光，产生了思乡之情。"
+      }
+    ],
+    "messages": [],
+    "chat_history": [
+      {
+        "role": "user",
+        "content": "我本将心照明月，奈何明月照水沟"
+      },
+      {
+        "role": "assistant",
+        "content": "这句话出自李白的《静夜思》，意思是诗人本想静静地欣赏月光，但明月却照亮了水沟，诗人由此联想到家乡的月光，产生了思乡之情。"
+      }
+    ],
+    "starred": false
+  },
+  {
+    "id": "b5725bfa78a0",
+    "ts": "2026-12-17 19:34:33",
+    "source_text": "你吃了吗",
+    "source": "auto",
+    "target": "auto",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "kind": "general",
+    "mode": "general",
+    "role_id": "r48d2fb61",
+    "role_name": "测试",
+    "turns": [
+      {
+        "role": "user",
+        "label": "你",
+        "text": "你吃了吗"
+      },
+      {
+        "role": "assistant",
+        "label": "测试",
+        "text": "喵呜！我还没吃呢！肚子好饿，想吃小鱼干或者香喷喷的猫粮！"
+      }
+    ],
+    "messages": [],
+    "chat_history": [
+      {
+        "role": "user",
+        "content": "你吃了吗"
+      },
+      {
+        "role": "assistant",
+        "content": "喵呜！我还没吃呢！肚子好饿，想吃小鱼干或者香喷喷的猫粮！"
+      }
+    ],
+    "starred": false
+  },
+  {
+    "id": "bac8ec567444",
+    "ts": "2026-12-17 18:35:57",
+    "source_text": "对话框、复制按钮、真实桌面启动常驻（无 error.log）全部通过。图片→视觉模型的完整链路前半段已确认（读到 185KB 图片并切到 vision 模型），完整翻译因模型较慢没在测试里等完，但视觉模型识别能力已单独验证准确。",
+    "source": "zh",
+    "target": "en",
+    "model": "translategemma:4b",
+    "has_image": false,
+    "turns": [
+      {
+        "role": "user",
+        "label": "原文",
+        "text": "对话框、复制按钮、真实桌面启动常驻（无 error.log）全部通过。图片→视觉模型的完整链路前半段已确认（读到 185KB 图片并切到 vision 模型），完整翻译因模型较慢没在测试里等完，但视觉模型识别能力已单独验证准确。"
+      },
+      {
+        "role": "assistant",
+        "label": "译文",
+        "text": "Dialog box, copy button, and real desktop startup with persistent processes (without error.log) all working correctly. The first half of the complete image processing pipeline (from reading the 185KB image and passing it to the vision model) has been verified. The complete translation was not finished due to the model's slow speed during testing, but the accuracy of the vision model has been independently verified."
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个专业翻译引擎。把用户提供的「原文」完整翻译成英语。\n严格规则：\n1. 只输出译文正文，不要输出任何说明、注释、引号、前缀或源语言复述。\n2. 保留原文的段落、换行、列表与标点风格。\n3. 图中/原文的语言请自动识别（不要输出识别结果）。\n4. 译文要自然地道，符合目标语言表达习惯。"
+      },
+      {
+        "role": "user",
+        "content": "对话框、复制按钮、真实桌面启动常驻（无 error.log）全部通过。图片→视觉模型的完整链路前半段已确认（读到 185KB 图片并切到 vision 模型），完整翻译因模型较慢没在测试里等完，但视觉模型识别能力已单独验证准确。"
+      },
+      {
+        "role": "assistant",
+        "content": "Dialog box, copy button, and real desktop startup with persistent processes (without error.log) all working correctly. The first half of the complete image processing pipeline (from reading the 185KB image and passing it to the vision model) has been verified. The complete translation was not finished due to the model's slow speed during testing, but the accuracy of the vision model has been independently verified."
+      }
+    ],
+    "starred": false
+  }
+]

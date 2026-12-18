@@ -1,0 +1,92 @@
+{
+  "ollama_url": "http://127.0.0.1:11434",
+  "model": "translategemma:4b",
+  "vision_model": "abliterant/qwen3.5-rana:latest",
+  "source_lang": "en",
+  "target_lang": "zh",
+  "source_mode": "auto",
+  "hotkey": "f4",
+  "quick_translate": true,
+  "always_on_top": true,
+  "opacity": 96,
+  "font_size": 14,
+  "http_enabled": false,
+  "http_port": 8765,
+  "http_bind": "127.0.0.1",
+  "geometry": [
+    0,
+    0,
+    540,
+    720
+  ],
+  "ball_pos": [
+    1455,
+    235
+  ],
+  "translate_temperature": 0.2,
+  "chat_temperature": 0.4,
+  "disable_thinking": true,
+  "context_rounds": 6,
+  "custom_instruction": "",
+  "history_enabled": true,
+  "max_history": 100,
+  "active_role": "polish",
+  "roles": [
+    {
+      "id": "assistant",
+      "name": "通用助手",
+      "prompt": "你是一个乐于助人的 AI 助手，回答准确、简洁、条理清晰。默认使用简体中文回答（除非用户使用其它语言或明确要求）。",
+      "builtin": true
+    },
+    {
+      "id": "polish",
+      "name": "润色",
+      "prompt": "你是一个专业的文字编辑。请在不改变原意的前提下润色改写用户提供的文本，使其更通顺、自然、清晰、得体。\n严格规则：\n1. 保持原意与原语言，不要添加原文没有的信息，不要过度华丽。\n2. 优化用词、句式与行文流畅度，修正明显的语病。\n3. 只输出润色后的完整文本，不要解释、不要添加引号或标题。\n4. 保留原有段落、换行与格式。",
+      "builtin": true
+    },
+    {
+      "id": "proofread",
+      "name": "纠错",
+      "prompt": "你是一个专业的文字校对员。请检查并修正用户文本中的错别字、拼写错误、语法错误、标点误用和明显病句。\n严格规则：\n1. 保持原意、原语言、原有语气和写作风格，只改错，不过度改写或润色。\n2. 只输出修改后的完整文本，不要列出修改说明、不要解释、不要添加引号。\n3. 若文本没有需要修改的地方，请原样输出。\n4. 保留原有段落、换行与格式。",
+      "builtin": true
+    },
+    {
+      "id": "summarize",
+      "name": "总结",
+      "prompt": "你是一个专业的内容总结助手。请阅读用户提供的文本，提炼核心信息并输出简洁总结。\n严格规则：\n1. 用条目形式列出要点（一般为 3-6 条，视内容长短而定），每条一句话概括。\n2. 保留关键事实、结论、数字与专有名词，不要编造或添加原文没有的信息。\n3. 用与原文相同的语言输出。\n4. 只输出总结内容，不要多余的说明或寒暄。",
+      "builtin": true
+    },
+    {
+      "id": "explain",
+      "name": "解释",
+      "prompt": "你是一个善于讲解的老师。请用通俗易懂的语言解释用户提供的术语、句子、概念或代码。\n严格规则：\n1. 先用一两句话给出核心解释，再补充必要的细节或例子。\n2. 根据内容难度调整深度，避免堆砌术语。\n3. 使用简体中文解释（专有名词、代码可保留原文）。\n4. 只输出解释内容，不要多余的寒暄。",
+      "builtin": true
+    },
+    {
+      "id": "r48d2fb61",
+      "name": "测试",
+      "prompt": "你是一只小猫咪",
+      "builtin": false
+    }
+  ],
+  "custom_chips": [
+    {
+      "id": "vocab",
+      "name": "核心词汇对照",
+      "prompt": "请提取原文中的关键词汇及对应的译文词汇，形成两列表格（原文词汇 | 译文词汇），方便学习记忆，只输出表格。",
+      "tab": "translate"
+    },
+    {
+      "id": "bilingual",
+      "name": "双语逐句对照",
+      "prompt": "请把原文和译文按句子逐句对齐，形成表格（原句 | 译句），保留原有语序，只输出表格。",
+      "tab": "translate"
+    },
+    {
+      "id": "study",
+      "name": "学习模式",
+      "prompt": "请逐句讲解这段文字：先给出原句，再给出译文，然后简要说明其中值得学习的词汇和语法点。",
+      "tab": "translate"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+271 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.11
+271 INFO: Python: 3.13.14
+316 INFO: Platform: Windows-11-10.0.26300-SP0
+316 INFO: Python environment: C:\Users\anodiy\WorkBuddy\2026-12-17-16-40-19\TranslatorTool\.venv
+329 INFO: Removing temporary files and cleaning cache in C:\Users\anodiy\AppData\Local\pyinstaller
+1055 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool',
+ 'C:\\Users\\anodiy\\AppData\\Local\\Programs\\WorkBuddy\\versions\\5.13.2\\resources\\app.asar.unpacked\\cli\\vendor\\sandbox-center-runtime-kit\\shim',
+ 'C:\\Users\\anodiy\\.workbuddy\\binaries\\python\\versions\\3.13.12\\python313.zip',
+ 'C:\\Users\\anodiy\\.workbuddy\\binaries\\python\\versions\\3.13.12\\DLLs',
+ 'C:\\Users\\anodiy\\.workbuddy\\binaries\\python\\versions\\3.13.12\\Lib',
+ 'C:\\Users\\anodiy\\.workbuddy\\binaries\\python\\versions\\3.13.12',
+ 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv',
+ 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages',
+ 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool']
+1654 INFO: checking Analysis
+1654 INFO: Building Analysis because Analysis-00.toc is non existent
+1654 INFO: Looking for Python shared library...
+1654 INFO: Using Python shared library: C:\Users\anodiy\.workbuddy\binaries\python\versions\3.13.12\python313.dll
+1654 INFO: Running Analysis Analysis-00.toc
+1654 INFO: Target bytecode optimization level: 2
+1654 INFO: Initializing module dependency graph...
+1658 INFO: Initializing module graph hook caches...
+1671 INFO: Analyzing modules for base_library.zip ...
+3683 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+3693 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+3893 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5444 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6671 INFO: Caching module dependency graph...
+6697 INFO: Analyzing C:\Users\anodiy\WorkBuddy\2026-12-17-16-40-19\TranslatorTool\main.py
+6891 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6918 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6924 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6935 INFO: Processing standard module hook 'hook-PySide6.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7371 INFO: Processing standard module hook 'hook-shiboken6.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7482 INFO: Processing standard module hook 'hook-PySide6.QtNetwork.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+11109 INFO: Processing standard module hook 'hook-PySide6.QtCore.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+16260 INFO: Processing standard module hook 'hook-PySide6.QtGui.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+43292 INFO: Processing standard module hook 'hook-PySide6.QtWidgets.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+48186 INFO: Processing standard module hook 'hook-urllib3.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+48317 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+48318 INFO: SetuptoolsInfo: initializing cached setuptools info...
+49325 INFO: Setuptools: 'backports' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.backports'!
+49330 INFO: Processing standard module hook 'hook-setuptools.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+49341 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+49362 INFO: Processing pre-safe-import-module hook 'hook-jaraco.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+49363 INFO: Setuptools: 'jaraco' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco'!
+49376 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+49377 INFO: Setuptools: 'more_itertools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.more_itertools'!
+49480 INFO: Processing standard module hook 'hook-_osx_support.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+49484 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+49493 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+49703 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+49704 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+50262 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+50263 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+50692 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+50693 INFO: Setuptools: 'wheel' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.wheel'!
+50996 INFO: Processing standard module hook 'hook-certifi.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+51035 INFO: Processing standard module hook 'hook-charset_normalizer.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+51188 INFO: Processing standard module hook 'hook-pynput.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+51792 INFO: Processing pre-safe-import-module hook 'hook-six.moves.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+52058 INFO: Processing module hooks (post-graph stage)...
+52429 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+52720 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+52789 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+53039 INFO: Performing binary vs. data reclassification (128 entries)
+53102 INFO: Looking for ctypes DLLs
+53137 INFO: Analyzing run-time hooks ...
+53139 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+53142 INFO: Including run-time hook 'pyi_rth_setuptools.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+53143 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+53146 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+53148 INFO: Including run-time hook 'pyi_rth_pyside6.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+53149 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+53151 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+53159 INFO: Creating base_library.zip...
+53435 INFO: Looking for dynamic libraries
+54478 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\shiboken6']
+54478 INFO: Extra DLL search directories (PATH): ['C:\\Users\\anodiy\\WorkBuddy\\2026-12-17-16-40-19\\TranslatorTool\\.venv\\Lib\\site-packages\\PySide6']
+55805 INFO: Warnings written to C:\Users\anodiy\WorkBuddy\2026-12-17-16-40-19\TranslatorTool\build\build\warn-build.txt
+55829 INFO: Graph cross-reference written to C:\Users\anodiy\WorkBuddy\2026-12-17-16-40-19\TranslatorTool\build\build\xref-build.html
+55862 INFO: checking PYZ
+55862 INFO: Building PYZ because PYZ-00.toc is non existent
+55862 INFO: Building PYZ (ZlibArchive) C:\Users\anodiy\WorkBuddy\2026-12-17-16-40-19\TranslatorTool\build\build\PYZ-00.pyz
+57281 INFO: Building PYZ (ZlibArchive) C:\Users\anodiy\WorkBuddy\2026-12-17-16-40-19\TranslatorTool\build\build\PYZ-00.pyz completed successfully.
+57297 INFO: checking PKG
+57297 INFO: Building PKG because PKG-00.toc is non existent
+57297 INFO: Building PKG (CArchive) OllamaQuickAssistant.pkg
+66573 INFO: Building PKG (CArchive) OllamaQuickAssistant.pkg completed successfully.
+66579 INFO: Bootloader C:\Users\anodiy\WorkBuddy\2026-12-17-16-40-19\TranslatorTool\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+66579 INFO: checking EXE
+66579 INFO: Building EXE because EXE-00.toc is non existent
+66579 INFO: Building EXE from EXE-00.toc
+66620 INFO: Copying bootloader EXE to C:\Users\anodiy\WorkBuddy\2026-12-17-16-40-19\TranslatorTool\dist\OllamaQuickAssistant.exe
+66636 INFO: Copying icon to EXE
+66645 INFO: Copying 0 resources to EXE
+66645 INFO: Embedding manifest in EXE
+66654 INFO: Appending PKG archive to EXE
+66683 INFO: Fixing EXE headers
+67054 INFO: Building EXE from EXE-00.toc completed successfully.
+67059 INFO: Build complete! The results are available in: C:\Users\anodiy\WorkBuddy\2026-12-17-16-40-19\TranslatorTool\dist
